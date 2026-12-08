@@ -32,46 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by National Reserve Bank of Tonga — 36 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-08 by National Reserve Bank of Tonga — 36 rates. Updated 2026-12-08.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| TOP | AUD | buy | 0.6303 |
-| TOP | AUD | middle | 0.6175 |
-| TOP | AUD | sell | 0.6047 |
-| TOP | CAD | buy | 0.6015 |
-| TOP | CAD | middle | 0.5822 |
-| TOP | CAD | sell | 0.5629 |
-| TOP | CHF | buy | 0.3609 |
-| TOP | CHF | middle | 0.3459 |
-| TOP | CHF | sell | 0.3309 |
-| TOP | EUR | buy | 0.3967 |
-| TOP | EUR | middle | 0.3765 |
-| TOP | EUR | sell | 0.3562 |
-| TOP | FJD | buy | 0.9512 |
-| TOP | FJD | middle | 0.931 |
-| TOP | FJD | sell | 0.9109 |
-| TOP | GBP | buy | 0.3269 |
-| TOP | GBP | middle | 0.3136 |
-| TOP | GBP | sell | 0.3002 |
-| TOP | JPY | buy | 66.8868 |
-| TOP | JPY | middle | 65.6104 |
-| TOP | JPY | sell | 64.3341 |
-| TOP | NZD | buy | 0.7629 |
-| TOP | NZD | middle | 0.7483 |
-| TOP | NZD | sell | 0.7336 |
-| TOP | SEK | buy | 4.3541 |
-| TOP | SEK | middle | 4.2255 |
-| TOP | SEK | sell | 4.097 |
-| TOP | SGD | buy | 0.5551 |
-| TOP | SGD | middle | 0.5323 |
-| TOP | SGD | sell | 0.5096 |
-| TOP | USD | buy | 0.4165 |
-| TOP | USD | middle | 0.4089 |
-| TOP | USD | sell | 0.4012 |
-| TOP | WST | buy | 1.2448 |
-| TOP | WST | middle | 1.125 |
-| TOP | WST | sell | 1.0052 |
+| TOP | AUD | buy | 0.6327 |
+| TOP | AUD | middle | 0.6199 |
+| TOP | AUD | sell | 0.6071 |
+| TOP | CAD | buy | 0.6004 |
+| TOP | CAD | middle | 0.5811 |
+| TOP | CAD | sell | 0.5618 |
+| TOP | CHF | buy | 0.3607 |
+| TOP | CHF | middle | 0.3457 |
+| TOP | CHF | sell | 0.3307 |
+| TOP | EUR | buy | 0.3945 |
+| TOP | EUR | middle | 0.3743 |
+| TOP | EUR | sell | 0.354 |
+| TOP | FJD | buy | 0.9526 |
+| TOP | FJD | middle | 0.9324 |
+| TOP | FJD | sell | 0.9122 |
+| TOP | GBP | buy | 0.3261 |
+| TOP | GBP | middle | 0.3128 |
+| TOP | GBP | sell | 0.2994 |
+| TOP | JPY | buy | 66.6518 |
+| TOP | JPY | middle | 65.3704 |
+| TOP | JPY | sell | 64.0891 |
+| TOP | NZD | buy | 0.7625 |
+| TOP | NZD | middle | 0.7476 |
+| TOP | NZD | sell | 0.7326 |
+| TOP | SEK | buy | 4.3372 |
+| TOP | SEK | middle | 4.2087 |
+| TOP | SEK | sell | 4.0801 |
+| TOP | SGD | buy | 0.5539 |
+| TOP | SGD | middle | 0.5312 |
+| TOP | SGD | sell | 0.5084 |
+| TOP | USD | buy | 0.4161 |
+| TOP | USD | middle | 0.4085 |
+| TOP | USD | sell | 0.4008 |
+| TOP | WST | buy | 1.2466 |
+| TOP | WST | middle | 1.1268 |
+| TOP | WST | sell | 1.007 |
 
 </details>
 
