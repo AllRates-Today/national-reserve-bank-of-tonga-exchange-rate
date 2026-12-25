@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by National Reserve Bank of Tonga — 36 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-24 by National Reserve Bank of Tonga — 36 rates. Updated 2026-12-25.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -44,7 +44,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | TOP | CAD | sell | 0.5644 |
 | TOP | CHF | buy | 0.3649 |
 | TOP | CHF | middle | 0.3499 |
-| TOP | CHF | sell | 0.3449 |
+| TOP | CHF | sell | 0.3349 |
 | TOP | EUR | buy | 0.4001 |
 | TOP | EUR | middle | 0.3798 |
 | TOP | EUR | sell | 0.3596 |
